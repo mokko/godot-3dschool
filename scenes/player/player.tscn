@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ccprdr7oeai8k"]
 
 [ext_resource type="Texture2D" uid="uid://dkwpgeqtcnul3" path="res://textures/2dsprites/pagerobot.png" id="1_4flbx"]
-[ext_resource type="Script" uid="uid://cyek1lnhwrsvi" path="res://scenes/player scene/character_body_3d.gd" id="1_4ojry"]
+[ext_resource type="Script" uid="uid://cyek1lnhwrsvi" path="res://scenes/player/character_body_3d.gd" id="1_4ojry"]
 [ext_resource type="Texture2D" uid="uid://drsvepctkolv7" path="res://textures/2dsprites/pagerobot front.png" id="2_tw1hs"]
 
 [sub_resource type="GDScript" id="GDScript_tw1hs"]
@@ -22,6 +22,11 @@ script = SubResource("GDScript_tw1hs")
 [node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=81735177]
 collision_mask = 15
 script = ExtResource("1_4ojry")
+speed = null
+jump_velocity = null
+mouse_sensitivity = null
+bob_amplitude = null
+bob_frequency = null
 
 [node name="Sprite3D" type="Sprite3D" parent="CharacterBody3D" unique_id=1760925995]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.01)
